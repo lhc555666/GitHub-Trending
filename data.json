@@ -1,32 +1,33 @@
 {
-  "lastUpdate": "2026/12/08 09:07:47",
+  "lastUpdate": "2026/12/09 08:43:13",
   "charts": {
     "languageDistribution": {
-      "Rust": 1,
       "HLSL": 1,
-      "C++": 2,
       "JavaScript": 2,
-      "Python": 2,
-      "Lean": 1
+      "C++": 1,
+      "Python": 3,
+      "Rust": 1,
+      "Lean": 1,
+      "PowerShell": 1
     },
     "starGrowth": {
       "labels": [
-        "12-02",
         "12-03",
         "12-04",
         "12-05",
         "12-06",
         "12-07",
-        "12-08"
+        "12-08",
+        "12-09"
       ],
       "data": [
-        2288,
         2278,
         1981,
         2004,
         2619,
         3330,
-        4109
+        4109,
+        3005
       ]
     }
   },
@@ -34,26 +35,6 @@
     "All": [
       {
         "rank": 1,
-        "name": "wrong-nebula/sculta",
-        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 13262,
-          "forks": 1072
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/263823322?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "larpcity/larp",
         "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
         "language": {
@@ -62,8 +43,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10214,
-          "forks": 1762
+          "totalStars": 12846,
+          "forks": 2089
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/365798485?v=4"
@@ -73,27 +54,7 @@
         ]
       },
       {
-        "rank": 3,
-        "name": "mxhm11cr/WSM",
-        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 5344,
-          "forks": 342
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/100222176?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 4,
+        "rank": 2,
         "name": "HKUDS/Game-Anything",
         "description": "Game-Anything: Play Games. Learn Anything",
         "language": {
@@ -102,8 +63,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3043,
-          "forks": 308
+          "totalStars": 3795,
+          "forks": 399
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/118165258?v=4"
@@ -113,7 +74,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 3,
         "name": "MiniMax-AI/MFlashKV",
         "description": "暂无描述",
         "language": {
@@ -122,8 +83,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2027,
-          "forks": 164
+          "totalStars": 2490,
+          "forks": 224
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/194880281?v=4"
@@ -133,27 +94,7 @@
         ]
       },
       {
-        "rank": 6,
-        "name": "luka0x12/Lyra",
-        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1844,
-          "forks": 222
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/218414541?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 4,
         "name": "xikhar/pixelcore",
         "description": "An Agent Skill for making pixel art games and animations",
         "language": {
@@ -162,8 +103,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1674,
-          "forks": 150
+          "totalStars": 2096,
+          "forks": 178
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -173,7 +114,47 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 5,
+        "name": "RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1914,
+          "forks": 294
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/184302462?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1556,
+          "forks": 180
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/87082093?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "google-deepmind/formal-papers",
         "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
         "language": {
@@ -182,8 +163,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1337,
-          "forks": 156
+          "totalStars": 1425,
+          "forks": 167
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/8596759?v=4"
@@ -193,89 +174,27 @@
         ]
       },
       {
+        "rank": 8,
+        "name": "atomsprout/vphone-windows",
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "language": {
+          "name": "PowerShell",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1398,
+          "forks": 148
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/355637793?v=4"
+        ],
+        "tags": [
+          "#PowerShell"
+        ]
+      },
+      {
         "rank": 9,
-        "name": "MiniMax-AI/MiniMax-M4",
-        "description": "暂无描述",
-        "language": {
-          "name": "Unknown",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1210,
-          "forks": 56
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/194880281?v=4"
-        ],
-        "tags": [
-          "#Trending"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "RX-003/g1-multiline-research",
-        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1137,
-          "forks": 468
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/81676535?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      }
-    ],
-    "Python": [
-      {
-        "rank": 1,
-        "name": "luka0x12/Lyra",
-        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1844,
-          "forks": 222
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/218414541?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 2,
-        "name": "RX-003/g1-multiline-research",
-        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1137,
-          "forks": 468
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/81676535?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "datawhalechina/how-agentic",
         "description": "📚 《从零开始设计智能体》",
         "language": {
@@ -284,8 +203,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1053,
-          "forks": 99
+          "totalStars": 1270,
+          "forks": 118
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/46047812?v=4"
@@ -295,20 +214,102 @@
         ]
       },
       {
-        "rank": 4,
-        "name": "sarvarbekabdupattoyev/dictator-win",
-        "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "rank": 10,
+        "name": "Covex-Code/covex-neuron",
+        "description": "暂无描述",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 819,
-          "forks": 5
+          "totalStars": 1260,
+          "forks": 650
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/64975577?v=4"
+          "https://avatars.githubusercontent.com/u/361869142?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      }
+    ],
+    "Python": [
+      {
+        "rank": 1,
+        "name": "RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1914,
+          "forks": 294
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/184302462?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "datawhalechina/how-agentic",
+        "description": "📚 《从零开始设计智能体》",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1270,
+          "forks": 118
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/46047812?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Covex-Code/covex-neuron",
+        "description": "暂无描述",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1260,
+          "forks": 650
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/361869142?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1215,
+          "forks": 478
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/81676535?v=4"
         ],
         "tags": [
           "#Python"
@@ -324,8 +325,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 518,
-          "forks": 74
+          "totalStars": 1002,
+          "forks": 141
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/133188292?v=4"
@@ -336,6 +337,66 @@
       },
       {
         "rank": 6,
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 820,
+          "forks": 6
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/64975577?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "bunnymarcus/nano-banana-3-api",
+        "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 777,
+          "forks": 5
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/366693069?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "NVlabs/nanolize",
+        "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 587,
+          "forks": 36
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/2695301?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
         "name": "viante-ai/free-face-recognition",
         "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
         "language": {
@@ -355,7 +416,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 10,
         "name": "suyash-singh101/fast-dpdfnet",
         "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
         "language": {
@@ -364,71 +425,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 414,
-          "forks": 31
+          "totalStars": 442,
+          "forks": 35
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/89455838?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "VoiceStudio-Labs/VoiceStudio",
-        "description": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>      AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 339,
-          "forks": 71
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/365825600?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "zhiran233/bitcoin-quantum-resilience",
-        "description": "Post-quantum BTC transaction authorization using P2MR and ML-DSA-65",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 311,
-          "forks": 4
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/364407992?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "d3xvn/pawn",
-        "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 309,
-          "forks": 32
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/26357843?v=4"
         ],
         "tags": [
           "#Python"
@@ -446,8 +447,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3043,
-          "forks": 308
+          "totalStars": 3795,
+          "forks": 399
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/118165258?v=4"
@@ -466,8 +467,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1674,
-          "forks": 150
+          "totalStars": 2096,
+          "forks": 178
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -478,46 +479,6 @@
       },
       {
         "rank": 3,
-        "name": "huladabang/luci-theme-maofan",
-        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 695,
-          "forks": 67
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/47854242?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 4,
-        "name": "matheusmongarde/zapflow",
-        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 439,
-          "forks": 125
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/215304812?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "Aditya1404Sal/wasmdroid",
         "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
         "language": {
@@ -526,8 +487,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 362,
-          "forks": 37
+          "totalStars": 747,
+          "forks": 79
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/91340059?v=4"
@@ -537,7 +498,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 4,
         "name": "murasamelabo/how-ad-works",
         "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
         "language": {
@@ -546,8 +507,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 340,
-          "forks": 15
+          "totalStars": 381,
+          "forks": 16
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/35388078?v=4"
@@ -557,7 +518,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "limin112/paperX",
         "description": "暂无描述",
         "language": {
@@ -566,8 +527,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 324,
-          "forks": 56
+          "totalStars": 368,
+          "forks": 63
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1990398?v=4"
@@ -577,29 +538,49 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "agnogad/ohmyrust",
-        "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+        "rank": 6,
+        "name": "ethanplusai/designtaste",
+        "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 274,
-          "forks": 16
+          "totalStars": 285,
+          "forks": 28
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/224934819?v=4"
+          "https://avatars.githubusercontent.com/u/249879463?v=4"
         ],
         "tags": [
           "#JavaScript"
         ]
       },
       {
-        "rank": 9,
+        "rank": 7,
+        "name": "veristack-ai/face-recognition-api-javascript",
+        "description": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N), face login, liveness detection and age screening, with a browser demo.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 244,
+          "forks": 108
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/366144330?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "veristack-ai/id-document-verification-api-javascript",
-        "description": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.",
+        "description": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading, document liveness and ID + selfie verification, with a browser demo.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
@@ -617,9 +598,29 @@
         ]
       },
       {
+        "rank": 9,
+        "name": "veristack-ai/synthetic-test-documents-api-python",
+        "description": "Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 241,
+          "forks": 108
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/366144330?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
         "rank": 10,
-        "name": "veristack-ai/id-document-verification-api-python",
-        "description": "ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.",
+        "name": "veristack-ai/synthetic-test-documents-api-javascript",
+        "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
@@ -640,26 +641,6 @@
     "C++": [
       {
         "rank": 1,
-        "name": "mxhm11cr/WSM",
-        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 5344,
-          "forks": 342
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/100222176?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "MiniMax-AI/MFlashKV",
         "description": "暂无描述",
         "language": {
@@ -668,8 +649,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2027,
-          "forks": 164
+          "totalStars": 2490,
+          "forks": 224
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/194880281?v=4"
@@ -679,27 +660,27 @@
         ]
       },
       {
-        "rank": 3,
-        "name": "LewisOrton/tailremote",
-        "description": "0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.",
+        "rank": 2,
+        "name": "LoreanXavier/WinCompositorGuard",
+        "description": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 381,
-          "forks": 36
+          "totalStars": 407,
+          "forks": 12
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/9100561?v=4"
+          "https://avatars.githubusercontent.com/u/41537900?v=4"
         ],
         "tags": [
           "#C++"
         ]
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "CabbirdAP/Kibo",
         "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
         "language": {
@@ -708,7 +689,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 359,
+          "totalStars": 362,
           "forks": 81
         },
         "contributors": [
@@ -719,27 +700,7 @@
         ]
       },
       {
-        "rank": 5,
-        "name": "LoreanXavier/WinCompositorGuard",
-        "description": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 346,
-          "forks": 7
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/41537900?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 6,
+        "rank": 4,
         "name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
         "description": "Independent PHOTON reconstruction and .photon tools.",
         "language": {
@@ -748,8 +709,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 249,
-          "forks": 42
+          "totalStars": 273,
+          "forks": 45
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/126313366?v=4"
@@ -759,67 +720,27 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "pgarba/kraftwerk",
-        "description": "An MLIR-based lifter and deobfuscator for obfuscated code. x86-64 · i386 · AArch64 · ARMv7 · eBPF · Android DEX · Java (JVM) · JavaScript · WebAssembly ELF · PE · Mach-O (macOS, iOS) · eBPF ELF · APK / DEX · JAR / .class · JS / HTML · Wasm ",
+        "rank": 5,
+        "name": "wrong-nebula/tinyNeDO",
+        "description": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 240,
+          "totalStars": 229,
           "forks": 21
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/9589343?v=4"
+          "https://avatars.githubusercontent.com/u/263823322?v=4"
         ],
         "tags": [
           "#C++"
         ]
       },
       {
-        "rank": 8,
-        "name": "protobufzephyr724/red-dead-redemption-2-trainer",
-        "description": "Red Dead Redemption 2 Rampage Native ASI Trainer & Outfit Unlocker Cheat, Trainer, Mod Menu & ESP Overlay (v2.5.4 Windows 10/11 x64) — Cheats, Hack, Aimbot, Wallhack, Script & Free Download 2026.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 209,
-          "forks": 29
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/362738361?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "sfumato-ai/seppia",
-        "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 181,
-          "forks": 23
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357903575?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 10,
+        "rank": 6,
         "name": "ACDevkit/Kerosene",
         "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner",
         "language": {
@@ -828,11 +749,91 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 155,
-          "forks": 15
+          "totalStars": 217,
+          "forks": 27
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/196281844?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "satellitedown/qwengine",
+        "description": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) — DFlash2, 256K ctx, native --loop",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 163,
+          "forks": 27
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/331533552?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "dialectmaterial/extensa",
+        "description": "Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 158,
+          "forks": 18
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/66449356?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "3kh0/left-4-dead-2",
+        "description": "Left 4 Dead 2's source code, with files from the earliest Terror Strike prototype",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 131,
+          "forks": 51
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/58097612?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "JoinGeckoSeize/adbelabs",
+        "description": "暂无描述",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 122,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/337351641?v=4"
         ],
         "tags": [
           "#C++"
