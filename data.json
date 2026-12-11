@@ -1,31 +1,31 @@
 {
-  "lastUpdate": "2026/12/10 12:13:10",
+  "lastUpdate": "2026/12/11 12:56:19",
   "charts": {
     "languageDistribution": {
-      "HLSL": 1,
-      "JavaScript": 2,
-      "Python": 3,
+      "HLSL": 2,
       "C++": 2,
-      "Rust": 2
+      "JavaScript": 1,
+      "Python": 4,
+      "Rust": 1
     },
     "starGrowth": {
       "labels": [
-        "12-04",
         "12-05",
         "12-06",
         "12-07",
         "12-08",
         "12-09",
-        "12-10"
+        "12-10",
+        "12-11"
       ],
       "data": [
-        1981,
         2004,
         2619,
         3330,
         4109,
         3005,
-        4150
+        4150,
+        5050
       ]
     }
   },
@@ -34,15 +34,15 @@
       {
         "rank": 1,
         "name": "larpcity/larp",
-        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
         "language": {
           "name": "HLSL",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 15073,
-          "forks": 2408
+          "totalStars": 15884,
+          "forks": 2521
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/365798485?v=4"
@@ -53,46 +53,6 @@
       },
       {
         "rank": 2,
-        "name": "HKUDS/Game-Anything",
-        "description": "Game-Anything: Play Games. Learn Anything",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 5562,
-          "forks": 512
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/118165258?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 3,
-        "name": "RitOnchain/awesome-claude-trading",
-        "description": "Curated list of awesome Claude trading resources.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 4088,
-          "forks": 599
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/184302462?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "tiann/iDroid",
         "description": "Open an app. You're in iOS.",
         "language": {
@@ -101,8 +61,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3412,
-          "forks": 464
+          "totalStars": 6775,
+          "forks": 743
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -112,97 +72,57 @@
         ]
       },
       {
-        "rank": 5,
-        "name": "MiniMax-AI/MFlashKV",
-        "description": "暂无描述",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2784,
-          "forks": 279
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/194880281?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "Covex-Code/covex-neuron",
-        "description": "暂无描述",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2610,
-          "forks": 1310
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/361869142?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "xikhar/pixelcore",
-        "description": "An Agent Skill for making pixel art games and animations",
+        "rank": 3,
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2341,
-          "forks": 196
+          "totalStars": 6082,
+          "forks": 565
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/215908419?v=4"
+          "https://avatars.githubusercontent.com/u/118165258?v=4"
         ],
         "tags": [
           "#JavaScript"
         ]
       },
       {
-        "rank": 8,
-        "name": "sai2fast/zword",
-        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1994,
-          "forks": 244
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/87082093?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "51bodila/quant-trading-math",
-        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "rank": 4,
+        "name": "RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1861,
-          "forks": 442
+          "totalStars": 4289,
+          "forks": 638
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/184302462?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 3355,
+          "forks": 337
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
@@ -212,20 +132,100 @@
         ]
       },
       {
+        "rank": 6,
+        "name": "51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 3170,
+          "forks": 721
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/360441996?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Covex-Code/covex-neuron",
+        "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 3146,
+          "forks": 1587
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/361869142?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "MiniMax-AI/MFlashKV",
+        "description": "暂无描述",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2958,
+          "forks": 299
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/194880281?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "language": {
+          "name": "HLSL",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2436,
+          "forks": 195
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/343916803?v=4"
+        ],
+        "tags": [
+          "#HLSL"
+        ]
+      },
+      {
         "rank": 10,
-        "name": "QwinkleTee/fastsh",
-        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
         "language": {
           "name": "Rust",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1781,
-          "forks": 108
+          "totalStars": 2407,
+          "forks": 286
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/235264856?v=4"
+          "https://avatars.githubusercontent.com/u/87082093?v=4"
         ],
         "tags": [
           "#Rust"
@@ -243,8 +243,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4088,
-          "forks": 599
+          "totalStars": 4289,
+          "forks": 638
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/184302462?v=4"
@@ -255,19 +255,19 @@
       },
       {
         "rank": 2,
-        "name": "Covex-Code/covex-neuron",
-        "description": "暂无描述",
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2610,
-          "forks": 1310
+          "totalStars": 3355,
+          "forks": 337
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/361869142?v=4"
+          "https://avatars.githubusercontent.com/u/360441996?v=4"
         ],
         "tags": [
           "#Python"
@@ -283,8 +283,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1861,
-          "forks": 442
+          "totalStars": 3170,
+          "forks": 721
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
@@ -295,19 +295,19 @@
       },
       {
         "rank": 4,
-        "name": "datawhalechina/how-agentic",
-        "description": "📚 《从零开始设计智能体》",
+        "name": "Covex-Code/covex-neuron",
+        "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1450,
-          "forks": 138
+          "totalStars": 3146,
+          "forks": 1587
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/46047812?v=4"
+          "https://avatars.githubusercontent.com/u/361869142?v=4"
         ],
         "tags": [
           "#Python"
@@ -315,6 +315,26 @@
       },
       {
         "rank": 5,
+        "name": "anshpay/simbox",
+        "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1370,
+          "forks": 113
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/180309482?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 6,
         "name": "shengshu-ai/Vidu-S3",
         "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
         "language": {
@@ -323,8 +343,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1188,
-          "forks": 163
+          "totalStars": 1365,
+          "forks": 185
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/133188292?v=4"
@@ -334,7 +354,27 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 997,
+          "forks": 128
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/184302462?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "bunnymarcus/nano-banana-3-api",
         "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
         "language": {
@@ -343,7 +383,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 803,
+          "totalStars": 804,
           "forks": 133
         },
         "contributors": [
@@ -354,27 +394,27 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "NVlabs/nanolize",
-        "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+        "rank": 9,
+        "name": "maobao-ai/banana3-25d-parallax",
+        "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 781,
-          "forks": 43
+          "totalStars": 769,
+          "forks": 65
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/2695301?v=4"
+          "https://avatars.githubusercontent.com/u/7701063?v=4"
         ],
         "tags": [
           "#Python"
         ]
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "suyash-singh101/fast-dpdfnet",
         "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
         "language": {
@@ -383,51 +423,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 633,
-          "forks": 50
+          "totalStars": 681,
+          "forks": 56
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/89455838?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "weightspacelabs/theta",
-        "description": "Theta - a foundation model of neural networks",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 563,
-          "forks": 59
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/256623585?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "facebookresearch/loopmap",
-        "description": "LoopMap: Structure-from-Motion by Looping a Feedforward Transformer",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 501,
-          "forks": 20
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/16943930?v=4"
         ],
         "tags": [
           "#Python"
@@ -445,8 +445,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5562,
-          "forks": 512
+          "totalStars": 6082,
+          "forks": 565
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/118165258?v=4"
@@ -457,26 +457,6 @@
       },
       {
         "rank": 2,
-        "name": "xikhar/pixelcore",
-        "description": "An Agent Skill for making pixel art games and animations",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2341,
-          "forks": 196
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/215908419?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "Aditya1404Sal/wasmdroid",
         "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
         "language": {
@@ -485,8 +465,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1062,
-          "forks": 108
+          "totalStars": 1278,
+          "forks": 142
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/91340059?v=4"
@@ -496,27 +476,7 @@
         ]
       },
       {
-        "rank": 4,
-        "name": "murasamelabo/how-ad-works",
-        "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 398,
-          "forks": 18
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/35388078?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 5,
+        "rank": 3,
         "name": "limin112/paperX",
         "description": "暂无描述",
         "language": {
@@ -525,11 +485,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 395,
-          "forks": 66
+          "totalStars": 397,
+          "forks": 67
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1990398?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Jaciezyt/bot-avatar",
+        "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 386,
+          "forks": 16
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/66063199?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "wrong-nebula/tinyNeDO",
+        "description": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 366,
+          "forks": 33
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/263823322?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -545,8 +545,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 273,
-          "forks": 26
+          "totalStars": 359,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -557,46 +557,6 @@
       },
       {
         "rank": 7,
-        "name": "synvia-corp/Open-Higgsfield",
-        "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 252,
-          "forks": 56
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/261356886?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "michaelheina/threejs-cinematic-skill-for-agents",
-        "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 239,
-          "forks": 28
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/154630151?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "byJoey/cfnew-node",
         "description": "用 Node.js 跑的 VLESS 节点，能部署到 Enzonic Deploy 这类免费 PaaS，订阅和优选沿用 CFnew",
         "language": {
@@ -605,8 +565,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 239,
-          "forks": 288
+          "totalStars": 273,
+          "forks": 307
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/36790372?v=4"
@@ -616,20 +576,60 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "veristack-ai/face-recognition-api-javascript",
-        "description": "Node.js client and examples for the Veristack face recognition API: face verification, 1:N face search, face login, liveness detection and age check. Zero dependencies.",
+        "rank": 8,
+        "name": "lxe/inference-optimization",
+        "description": "A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 222,
-          "forks": 99
+          "totalStars": 254,
+          "forks": 30
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/366144330?v=4"
+          "https://avatars.githubusercontent.com/u/1486609?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+        "description": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 231,
+          "forks": 15
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/364693448?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Edigax/PS5-LiteJB",
+        "description": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 213,
+          "forks": 8
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/180107585?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -647,8 +647,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3412,
-          "forks": 464
+          "totalStars": 6776,
+          "forks": 743
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -667,8 +667,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2784,
-          "forks": 279
+          "totalStars": 2958,
+          "forks": 299
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/194880281?v=4"
@@ -687,7 +687,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 422,
+          "totalStars": 426,
           "forks": 13
         },
         "contributors": [
@@ -699,26 +699,6 @@
       },
       {
         "rank": 4,
-        "name": "wrong-nebula/tinyNeDO",
-        "description": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 323,
-          "forks": 27
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/263823322?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "larpcity/larpcity-neo",
         "description": "LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (that is larpcity/larp).",
         "language": {
@@ -727,8 +707,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 311,
-          "forks": 27
+          "totalStars": 390,
+          "forks": 34
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/365798485?v=4"
@@ -738,7 +718,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
         "description": "Independent PHOTON reconstruction and .photon tools.",
         "language": {
@@ -747,7 +727,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 281,
+          "totalStars": 283,
           "forks": 46
         },
         "contributors": [
@@ -758,67 +738,27 @@
         ]
       },
       {
+        "rank": 6,
+        "name": "Supermedo/gowc-pc",
+        "description": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 157,
+          "forks": 5
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/28518750?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
         "rank": 7,
-        "name": "dialectmaterial/extensa",
-        "description": "Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 192,
-          "forks": 20
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/66449356?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "satellitedown/qwengine",
-        "description": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) — DFlash2, 256K ctx, native --loop",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 169,
-          "forks": 28
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/331533552?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "M-Abozaid/airusb",
-        "description": "Share a USB printer, scanner or flash drive over Wi-Fi with an ESP32-S3 (USB/IP, ESPHome). 400-700 KB/s.  https://www.youtube.com/shorts/Lf9IfXzM9x8",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 146,
-          "forks": 8
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/23200283?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 10,
         "name": "3kh0/left-4-dead-2",
         "description": "Left 4 Dead 2's source code, with files from the earliest Terror Strike prototype",
         "language": {
@@ -827,11 +767,71 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 136,
-          "forks": 52
+          "totalStars": 140,
+          "forks": 51
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/58097612?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "gminustwo/3DNewLand",
+        "description": "暂无描述",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 133,
+          "forks": 2
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/347583672?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "JoinGeckoSeize/adbelabs",
+        "description": "暂无描述",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 122,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/337351641?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Long0823-1/Linux-Subsystem-for-macOS",
+        "description": "Linux Subsystem for macOS — Like WSL — but for macOS apps. Forked from mxhm11cr/WSM.",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 111,
+          "forks": 9
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/181741175?v=4"
         ],
         "tags": [
           "#C++"
