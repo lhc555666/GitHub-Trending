@@ -1,33 +1,31 @@
 {
-  "lastUpdate": "2026/12/17 03:59:29",
+  "lastUpdate": "2026/12/18 03:20:36",
   "charts": {
     "languageDistribution": {
       "Python": 3,
-      "JavaScript": 1,
-      "C++": 1,
-      "Objective-C": 1,
+      "JavaScript": 3,
       "Rust": 1,
       "Swift": 1,
-      "Kotlin": 1
+      "TypeScript": 1
     },
     "starGrowth": {
       "labels": [
-        "12-11",
         "12-12",
         "12-13",
         "12-14",
         "12-15",
         "12-16",
-        "12-17"
+        "12-17",
+        "12-18"
       ],
       "data": [
-        5050,
         4444,
         4108,
         4365,
         4388,
         3565,
-        3742
+        3742,
+        4412
       ]
     }
   },
@@ -43,8 +41,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 19839,
-          "forks": 3561
+          "totalStars": 26526,
+          "forks": 4676
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -63,8 +61,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3278,
-          "forks": 473
+          "totalStars": 4929,
+          "forks": 695
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -75,26 +73,6 @@
       },
       {
         "rank": 3,
-        "name": "ACE-Music/ACE-Music-V1-Flash",
-        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3141,
-          "forks": 246
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/209436471?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "anomalyco/blood",
         "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
         "language": {
@@ -103,8 +81,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2278,
-          "forks": 31
+          "totalStars": 2395,
+          "forks": 33
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/66570915?v=4"
@@ -114,57 +92,17 @@
         ]
       },
       {
-        "rank": 5,
-        "name": "petergpt/cpp-3d-styles",
-        "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2119,
-          "forks": 274
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/130558610?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "lostfnm/hotd0g",
-        "description": "暂无描述",
-        "language": {
-          "name": "Objective-C",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2084,
-          "forks": 385
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/109203870?v=4"
-        ],
-        "tags": [
-          "#Objective-C"
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 4,
         "name": "lymvista/DeskDive",
-        "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "language": {
           "name": "Rust",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1324,
-          "forks": 143
+          "totalStars": 2365,
+          "forks": 276
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/198450792?v=4"
@@ -174,7 +112,47 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 5,
+        "name": "azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1692,
+          "forks": 236
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/2115888?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "SirilLM/siri-llm",
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1654,
+          "forks": 205
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/369719020?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "huami1314/Facet",
         "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
         "language": {
@@ -183,8 +161,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1174,
-          "forks": 81
+          "totalStars": 1276,
+          "forks": 95
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/99124359?v=4"
@@ -194,20 +172,40 @@
         ]
       },
       {
+        "rank": 8,
+        "name": "nexu-io/opentv",
+        "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+        "language": {
+          "name": "TypeScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1120,
+          "forks": 227
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/263625318?v=4"
+        ],
+        "tags": [
+          "#TypeScript"
+        ]
+      },
+      {
         "rank": 9,
-        "name": "51bodila/awesome-chatgpt-trading",
-        "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
         "language": {
           "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1153,
-          "forks": 138
+          "totalStars": 1084,
+          "forks": 134
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/360441996?v=4"
+          "https://avatars.githubusercontent.com/u/134506645?v=4"
         ],
         "tags": [
           "#Python"
@@ -215,22 +213,22 @@
       },
       {
         "rank": 10,
-        "name": "ShintoKosei/Opusetta",
-        "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "name": "cayden970207/nb3-pixel-character-craft",
+        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
         "language": {
-          "name": "Kotlin",
+          "name": "Python",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1034,
-          "forks": 92
+          "totalStars": 1079,
+          "forks": 124
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/67397639?v=4"
+          "https://avatars.githubusercontent.com/u/254628825?v=4"
         ],
         "tags": [
-          "#Kotlin"
+          "#Python"
         ]
       }
     ],
@@ -245,8 +243,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 19839,
-          "forks": 3561
+          "totalStars": 26526,
+          "forks": 4676
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -257,46 +255,6 @@
       },
       {
         "rank": 2,
-        "name": "ACE-Music/ACE-Music-V1-Flash",
-        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3141,
-          "forks": 246
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/209436471?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 3,
-        "name": "51bodila/awesome-chatgpt-trading",
-        "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1153,
-          "forks": 138
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/360441996?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "zhenbai123/GPT-code-video-skills",
         "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
         "language": {
@@ -305,8 +263,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1027,
-          "forks": 129
+          "totalStars": 1084,
+          "forks": 134
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/134506645?v=4"
@@ -316,7 +274,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 3,
         "name": "cayden970207/nb3-pixel-character-craft",
         "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
         "language": {
@@ -325,8 +283,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 964,
-          "forks": 113
+          "totalStars": 1079,
+          "forks": 124
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/254628825?v=4"
@@ -336,7 +294,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 4,
         "name": "hejingzhouai/geminidock",
         "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "language": {
@@ -345,8 +303,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 853,
-          "forks": 109
+          "totalStars": 891,
+          "forks": 112
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3816997?v=4"
@@ -356,7 +314,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "Exploit-Garbage/Plumb",
         "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
         "language": {
@@ -365,8 +323,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 776,
-          "forks": 272
+          "totalStars": 822,
+          "forks": 284
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/298631731?v=4"
@@ -376,27 +334,7 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "xsser/agx",
-        "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-        "language": {
-          "name": "Python",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 704,
-          "forks": 78
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/1850771?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 6,
         "name": "vanwayplus/open_solved_jepa",
         "description": "Open 'Solved JEPA'",
         "language": {
@@ -405,8 +343,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 692,
-          "forks": 135
+          "totalStars": 758,
+          "forks": 148
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88694167?v=4"
@@ -416,7 +354,27 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 7,
+        "name": "xsser/agx",
+        "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 741,
+          "forks": 80
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/1850771?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "ds-kimi/keytremor",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
         "language": {
@@ -425,11 +383,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 633,
-          "forks": 57
+          "totalStars": 696,
+          "forks": 61
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/45228918?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "naklecha/caramel-2",
+        "description": "Caramel-2, a voice model that runs on your MacBook",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 692,
+          "forks": 57
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/31594715?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "xzx34/PaperDraw",
+        "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "language": {
+          "name": "Python",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 659,
+          "forks": 39
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/62083710?v=4"
         ],
         "tags": [
           "#Python"
@@ -447,8 +445,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3278,
-          "forks": 473
+          "totalStars": 4929,
+          "forks": 695
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -459,46 +457,6 @@
       },
       {
         "rank": 2,
-        "name": "SamG-Coder/ProcThreeTree",
-        "description": "暂无描述",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 844,
-          "forks": 124
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/13449963?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 3,
-        "name": "lovisdotio/cloud-lab",
-        "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 837,
-          "forks": 88
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/158358668?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "azakhary/humanoit",
         "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
         "language": {
@@ -507,11 +465,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 819,
-          "forks": 123
+          "totalStars": 1692,
+          "forks": 236
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "SirilLM/siri-llm",
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1654,
+          "forks": 205
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/369719020?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "lovisdotio/cloud-lab",
+        "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 867,
+          "forks": 90
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/158358668?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -527,8 +525,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 537,
-          "forks": 46
+          "totalStars": 660,
+          "forks": 62
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/268911718?v=4"
@@ -539,19 +537,19 @@
       },
       {
         "rank": 6,
-        "name": "SirilLM/siri-llm",
-        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "name": "ZSeven-W/craft-flow",
+        "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 478,
-          "forks": 55
+          "totalStars": 372,
+          "forks": 27
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/369719020?v=4"
+          "https://avatars.githubusercontent.com/u/218180147?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -559,26 +557,6 @@
       },
       {
         "rank": 7,
-        "name": "z1k1z/school-widget",
-        "description": "lotjason — расписание уроков на iPhone. Виджет для Scriptable: кабинет, таймер до звонка и следующий урок. Установка и инструкция — в README.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 345,
-          "forks": 35
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/234951362?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "cr545l/offidia",
         "description": "A complete note-taking app in a single HTML file. No server, no install, no account, no subscription",
         "language": {
@@ -587,11 +565,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 311,
-          "forks": 66
+          "totalStars": 366,
+          "forks": 69
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/10678303?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "z1k1z/school-widget",
+        "description": "lotjason — расписание уроков на iPhone. Виджет для Scriptable: кабинет, таймер до звонка и следующий урок. Установка и инструкция — в README.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 346,
+          "forks": 35
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/234951362?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -607,8 +605,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 293,
-          "forks": 77
+          "totalStars": 317,
+          "forks": 83
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/10742417?v=4"
@@ -619,19 +617,19 @@
       },
       {
         "rank": 10,
-        "name": "ZSeven-W/craft-flow",
-        "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+        "name": "Valen-Team/open-skydive",
+        "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
         "language": {
           "name": "JavaScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 269,
-          "forks": 20
+          "totalStars": 304,
+          "forks": 75
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/218180147?v=4"
+          "https://avatars.githubusercontent.com/u/341766111?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -641,19 +639,19 @@
     "C++": [
       {
         "rank": 1,
-        "name": "petergpt/cpp-3d-styles",
-        "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+        "name": "nyosegawa/irodori-cpu",
+        "description": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2119,
-          "forks": 274
+          "totalStars": 329,
+          "forks": 35
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/130558610?v=4"
+          "https://avatars.githubusercontent.com/u/116951203?v=4"
         ],
         "tags": [
           "#C++"
@@ -661,19 +659,19 @@
       },
       {
         "rank": 2,
-        "name": "chasmlol/reflex2-framewarp-reshade",
-        "description": "ReShade add-on that runs NVIDIA Reflex 2 Frame Warp (the runtime THE FINALS ships) in Cyberpunk 2077. No NVIDIA files included.",
+        "name": "cth9191/cpp-motion-guide",
+        "description": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts.",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 419,
-          "forks": 17
+          "totalStars": 318,
+          "forks": 46
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/246197476?v=4"
+          "https://avatars.githubusercontent.com/u/129889057?v=4"
         ],
         "tags": [
           "#C++"
@@ -689,8 +687,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 296,
-          "forks": 22
+          "totalStars": 304,
+          "forks": 23
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/20913587?v=4"
@@ -701,19 +699,19 @@
       },
       {
         "rank": 4,
-        "name": "nyosegawa/irodori-cpu",
-        "description": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+        "name": "skicarver522/VI-Emotes",
+        "description": "VI Emotes | Fortnite-style emote wheel and custom skeletal pose engine for GTA VI (build 1.0.2.1)",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 296,
-          "forks": 33
+          "totalStars": 265,
+          "forks": 14
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/116951203?v=4"
+          "https://avatars.githubusercontent.com/u/369632699?v=4"
         ],
         "tags": [
           "#C++"
@@ -721,19 +719,19 @@
       },
       {
         "rank": 5,
-        "name": "cth9191/cpp-motion-guide",
-        "description": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts.",
+        "name": "Loop16-art/specialk-windows-game-mod-framework",
+        "description": "Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
         "language": {
           "name": "C++",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 282,
-          "forks": 40
+          "totalStars": 226,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/129889057?v=4"
+          "https://avatars.githubusercontent.com/u/367719162?v=4"
         ],
         "tags": [
           "#C++"
@@ -749,7 +747,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 209,
+          "totalStars": 223,
           "forks": 1
         },
         "contributors": [
@@ -761,46 +759,6 @@
       },
       {
         "rank": 7,
-        "name": "Loop16-art/specialk-windows-game-mod-framework",
-        "description": "Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 200,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/367719162?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "skicarver522/VI-Emotes",
-        "description": "暂无描述",
-        "language": {
-          "name": "C++",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 191,
-          "forks": 11
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/369632699?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "tilt74/windows-timer-resolution",
         "description": "Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision in C++.",
         "language": {
@@ -809,7 +767,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 185,
+          "totalStars": 206,
           "forks": 0
         },
         "contributors": [
@@ -820,7 +778,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "Juno-24/sunshine-game-stream-host",
         "description": "Self-hosted game streaming server for Moonlight remote gaming on Windows PCs and compatible devices.",
         "language": {
@@ -829,11 +787,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 176,
+          "totalStars": 197,
           "forks": 0
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/367595913?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "witnesstodark/broken-sky",
+        "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 195,
+          "forks": 73
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/65425917?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Leaf296/Windows-Timer-Resolution",
+        "description": "Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision",
+        "language": {
+          "name": "C++",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 183,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/368091384?v=4"
         ],
         "tags": [
           "#C++"
